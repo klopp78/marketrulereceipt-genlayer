@@ -1,0 +1,7 @@
+CONTROLLED FICTIONAL REPORTING DOCUMENTATION - not an actual software publisher or market integration.
+
+DemoSDK identifies a stable release by its exact version string and a published_at UTC Unix-seconds timestamp. A future roadmap, prerelease, release candidate, draft, deleted notice or maintenance announcement is not a stable release. A release report states version, published_at and whether the release is stable.
+
+The agreed primary reporting endpoint is this document's declared reporting service; a proposed policy must name its exact source priority. If the primary endpoint is unavailable, contradictory, corrected without a clear timestamp, or cannot establish stable status and publication before the cutoff, no definitive event result can be inferred from this documentation alone. A policy must explicitly provide an unresolved or void fallback with a bounded resolution period.
+
+This document specifies an evidence format and limitations. It does not assert that DemoSDK v2.0 has shipped, that a real publisher controls this host, or that any trading platform uses MarketRuleReceipt.
