@@ -1,0 +1,15 @@
+{
+  "address": "0xA311d761A8b5451cC3d73eCB4e21cB008F7F1047",
+  "chain_id": 61999,
+  "proposal_id": "mrp_e0191eab6f65956dfc2126dfb2d9b809c1332e487c3a5c75eb857202cc7eaa0a",
+  "audit_id": "mra_87df7f544007aab68824f096ce55a53844abef095458557c93970f175feb81a2",
+  "lock_id": "mrl_0e3073ae27ce9e7fe63100e8b2ed081dd51b93dc3e586ddbb676c6f2ef0d7e9d",
+  "transactions": [
+    {"method":"deploy","hash":"0xe243b1795838f45fe4dc7b1ffa1a0c9d98e589fa9ec292c4a933074df1d2a5c3"},
+    {"method":"propose_policy","hash":"0x0157e43adb110b503cd69baae85c651b56dda7d01397537ed148ecb764c691a0"},
+    {"method":"audit_policy","hash":"0xa79ca696f836ac31a815636a8233fd28cb86282aab78ee2894520da257b9fffb"},
+    {"method":"approve_policy","hash":"0x39b62a8d25b594ef69f1c2813a4ea18c8e9a9c5524f2e84dff250fd58ce5c81e"},
+    {"method":"approve_policy","hash":"0x820f6d948947aa9aced1ae18d9c394fffd1070bc6ba385df975e20d3f4442e34"},
+    {"method":"freeze_policy","hash":"0xd1456c056eea18959e5480228d6ca87f0414f2112f29a80ab22cfd89e9b027ce"}
+  ]
+}

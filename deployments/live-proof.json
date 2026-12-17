@@ -1,0 +1,156 @@
+{
+  "checked_at": "2026-12-17T02:38:06.764Z",
+  "chain_id": 61999,
+  "address": "0xA311d761A8b5451cC3d73eCB4e21cB008F7F1047",
+  "source_sha256": "2c98597a701774f79ae11b4a1a93be186a167546fe65114af4d34d293fba69ec",
+  "source_matched": true,
+  "transactions": [
+    {
+      "method": "deploy",
+      "hash": "0xe243b1795838f45fe4dc7b1ffa1a0c9d98e589fa9ec292c4a933074df1d2a5c3",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "from": "0x1cA1256C6B1ac85dfCeFEf6FE3Fa2bAE996ec271",
+      "args": [],
+      "user_value_wei": "0"
+    },
+    {
+      "method": "propose_policy",
+      "hash": "0x0157e43adb110b503cd69baae85c651b56dda7d01397537ed148ecb764c691a0",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "from": "0x1cA1256C6B1ac85dfCeFEf6FE3Fa2bAE996ec271",
+      "args": [
+        "{\"market_ref\":\"demosdk-v2-controlled-20261217\",\"resolver\":\"0xE22D4Dc6865BD451411479D3A146EAFBd87D156B\",\"question\":\"In this explicitly fictional DemoSDK scenario, will stable version 2.0.0 be published by observation_cutoff (2026-12-18 00:00:00 UTC)?\",\"yes_condition\":\"YES exactly when the reporting API record has version 2.0.0, stable=true and published_at <= 1797552000. Pre-releases, drafts and maintenance updates do not qualify.\",\"no_condition\":\"NO only when an accessible complete reporting API history contains no qualifying stable 2.0.0 record with published_at <= 1797552000. Missing or contradictory history never establishes NO.\",\"cutoff_basis\":\"Compare integer UTC Unix seconds in published_at, not fetch time, to observation_cutoff 1797552000; equality qualifies. Market opens 2026-12-17 18:00:00 UTC.\",\"source_priority\":\"The sole pinned reporting specification defines the primary DemoSDK reporting API schema. Use only a complete history conforming to that specification. No actual publisher authenticity or current release is asserted.\",\"fallback\":\"If primary history is inaccessible, incomplete, contradictory, or has unclear corrections/timestamps, remain UNRESOLVED until 24 hours after observation_cutoff, then VOID; never infer YES or NO. No secondary source overrides it.\",\"opens_at\":1797530400,\"observation_cutoff\":1797552000,\"sources\":[{\"url\":\"https://raw.githubusercontent.com/klopp78/marketrulereceipt-genlayer/a8288181571eeab2f2b6a291aa5b9d70fbe7f2c2/examples/reporting-policy.txt\",\"sha256\":\"38718acdcb48005b153e83250d7342783002a4db16640364b5f326be8138af3c\"}]}",
+        "controlled-workflow-20261217-01",
+        "-"
+      ],
+      "user_value_wei": "0"
+    },
+    {
+      "method": "audit_policy",
+      "hash": "0xa79ca696f836ac31a815636a8233fd28cb86282aab78ee2894520da257b9fffb",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "from": "0x1cA1256C6B1ac85dfCeFEf6FE3Fa2bAE996ec271",
+      "args": [
+        "mrp_e0191eab6f65956dfc2126dfb2d9b809c1332e487c3a5c75eb857202cc7eaa0a"
+      ],
+      "user_value_wei": "0"
+    },
+    {
+      "method": "approve_policy",
+      "hash": "0x39b62a8d25b594ef69f1c2813a4ea18c8e9a9c5524f2e84dff250fd58ce5c81e",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "from": "0x1cA1256C6B1ac85dfCeFEf6FE3Fa2bAE996ec271",
+      "args": [
+        "mrp_e0191eab6f65956dfc2126dfb2d9b809c1332e487c3a5c75eb857202cc7eaa0a",
+        "mra_87df7f544007aab68824f096ce55a53844abef095458557c93970f175feb81a2"
+      ],
+      "user_value_wei": "0"
+    },
+    {
+      "method": "approve_policy",
+      "hash": "0x820f6d948947aa9aced1ae18d9c394fffd1070bc6ba385df975e20d3f4442e34",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "from": "0xE22D4Dc6865BD451411479D3A146EAFBd87D156B",
+      "args": [
+        "mrp_e0191eab6f65956dfc2126dfb2d9b809c1332e487c3a5c75eb857202cc7eaa0a",
+        "mra_87df7f544007aab68824f096ce55a53844abef095458557c93970f175feb81a2"
+      ],
+      "user_value_wei": "0"
+    },
+    {
+      "method": "freeze_policy",
+      "hash": "0xd1456c056eea18959e5480228d6ca87f0414f2112f29a80ab22cfd89e9b027ce",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "from": "0xE22D4Dc6865BD451411479D3A146EAFBd87D156B",
+      "args": [
+        "mrp_e0191eab6f65956dfc2126dfb2d9b809c1332e487c3a5c75eb857202cc7eaa0a",
+        "mra_87df7f544007aab68824f096ce55a53844abef095458557c93970f175feb81a2"
+      ],
+      "user_value_wei": "0"
+    }
+  ],
+  "scope": "Controlled fictional prelaunch policy. No wagering, transfers or external market integration.",
+  "proposal": {
+    "approvals": [
+      "0x1ca1256c6b1ac85dfcefef6fe3fa2bae996ec271",
+      "0xe22d4dc6865bd451411479d3a146eafbd87d156b"
+    ],
+    "audit_id": "mra_87df7f544007aab68824f096ce55a53844abef095458557c93970f175feb81a2",
+    "config": {
+      "chain_id": 61999,
+      "contract": "0xa311d761a8b5451cc3d73ecb4e21cb008f7f1047",
+      "cutoff_basis": "Compare integer UTC Unix seconds in published_at, not fetch time, to observation_cutoff 1797552000; equality qualifies. Market opens 2026-12-17 18:00:00 UTC.",
+      "fallback": "If primary history is inaccessible, incomplete, contradictory, or has unclear corrections/timestamps, remain UNRESOLVED until 24 hours after observation_cutoff, then VOID; never infer YES or NO. No secondary source overrides it.",
+      "issuer": "0x1ca1256c6b1ac85dfcefef6fe3fa2bae996ec271",
+      "market_ref": "demosdk-v2-controlled-20261217",
+      "no_condition": "NO only when an accessible complete reporting API history contains no qualifying stable 2.0.0 record with published_at <= 1797552000. Missing or contradictory history never establishes NO.",
+      "nonce": "controlled-workflow-20261217-01",
+      "observation_cutoff": 1797552000,
+      "opens_at": 1797530400,
+      "parent_id": "",
+      "question": "In this explicitly fictional DemoSDK scenario, will stable version 2.0.0 be published by observation_cutoff (2026-12-18 00:00:00 UTC)?",
+      "resolver": "0xe22d4dc6865bd451411479d3a146eafbd87d156b",
+      "schema": "marketrule.v1",
+      "source_priority": "The sole pinned reporting specification defines the primary DemoSDK reporting API schema. Use only a complete history conforming to that specification. No actual publisher authenticity or current release is asserted.",
+      "source_trust": "party_approved_reporting_docs_not_authenticated_publishers",
+      "sources": [
+        {
+          "sha256": "38718acdcb48005b153e83250d7342783002a4db16640364b5f326be8138af3c",
+          "url": "https://raw.githubusercontent.com/klopp78/marketrulereceipt-genlayer/a8288181571eeab2f2b6a291aa5b9d70fbe7f2c2/examples/reporting-policy.txt"
+        }
+      ],
+      "yes_condition": "YES exactly when the reporting API record has version 2.0.0, stable=true and published_at <= 1797552000. Pre-releases, drafts and maintenance updates do not qualify."
+    },
+    "configuration_hash": "e0191eab6f65956dfc2126dfb2d9b809c1332e487c3a5c75eb857202cc7eaa0a",
+    "created_at": 1797474643,
+    "id": "mrp_e0191eab6f65956dfc2126dfb2d9b809c1332e487c3a5c75eb857202cc7eaa0a",
+    "lock_id": "mrl_0e3073ae27ce9e7fe63100e8b2ed081dd51b93dc3e586ddbb676c6f2ef0d7e9d",
+    "state": "frozen"
+  },
+  "audit": {
+    "assessed_at": 1797474737,
+    "configuration_hash": "e0191eab6f65956dfc2126dfb2d9b809c1332e487c3a5c75eb857202cc7eaa0a",
+    "proposal_id": "mrp_e0191eab6f65956dfc2126dfb2d9b809c1332e487c3a5c75eb857202cc7eaa0a",
+    "result": {
+      "checks": {
+        "cutoff_clear": "met",
+        "fallback_clear": "met",
+        "outcomes_exclusive": "met",
+        "question_specific": "met",
+        "source_priority_clear": "met"
+      },
+      "configuration_hash": "e0191eab6f65956dfc2126dfb2d9b809c1332e487c3a5c75eb857202cc7eaa0a",
+      "readiness": "ready",
+      "reason": "semantic_audit",
+      "sources": [
+        {
+          "body": "CONTROLLED FICTIONAL REPORTING DOCUMENTATION - not an actual software publisher or market integration.\n\nDemoSDK identifies a stable release by its exact version string and a published_at UTC Unix-seconds timestamp. A future roadmap, prerelease, release candidate, draft, deleted notice or maintenance announcement is not a stable release. A release report states version, published_at and whether the release is stable.\n\nThe agreed primary reporting endpoint is this document's declared reporting service; a proposed policy must name its exact source priority. If the primary endpoint is unavailable, contradictory, corrected without a clear timestamp, or cannot establish stable status and publication before the cutoff, no definitive event result can be inferred from this documentation alone. A policy must explicitly provide an unresolved or void fallback with a bounded resolution period.\n\nThis document specifies an evidence format and limitations. It does not assert that DemoSDK v2.0 has shipped, that a real publisher controls this host, or that any trading platform uses MarketRuleReceipt.\n",
+          "expected_sha256": "38718acdcb48005b153e83250d7342783002a4db16640364b5f326be8138af3c",
+          "observed_sha256": "38718acdcb48005b153e83250d7342783002a4db16640364b5f326be8138af3c",
+          "state": "verified",
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/klopp78/marketrulereceipt-genlayer/a8288181571eeab2f2b6a291aa5b9d70fbe7f2c2/examples/reporting-policy.txt"
+        }
+      ]
+    },
+    "valid_until": 1797478337
+  },
+  "lock": {
+    "approvals": [
+      "0x1ca1256c6b1ac85dfcefef6fe3fa2bae996ec271",
+      "0xe22d4dc6865bd451411479d3a146eafbd87d156b"
+    ],
+    "audit_hash": "87df7f544007aab68824f096ce55a53844abef095458557c93970f175feb81a2",
+    "audit_id": "mra_87df7f544007aab68824f096ce55a53844abef095458557c93970f175feb81a2",
+    "configuration_hash": "e0191eab6f65956dfc2126dfb2d9b809c1332e487c3a5c75eb857202cc7eaa0a",
+    "frozen_at": 1797474934,
+    "opens_at": 1797530400,
+    "proposal_id": "mrp_e0191eab6f65956dfc2126dfb2d9b809c1332e487c3a5c75eb857202cc7eaa0a"
+  }
+}

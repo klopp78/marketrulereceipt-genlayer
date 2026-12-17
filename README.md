@@ -43,4 +43,10 @@ For the first proposal, use `parent_id` equal to `-` in Studio (canonicalized to
 
 Record the returned proposal ID, audit ID and lock ID from finalized successful executions. Confirm `get_proposal`, `get_audit`, `get_lock` and `get_frozen_policy(issuer, market_ref)` against those exact identifiers. Historical discovery uses `list_proposals(offset, limit)` and `list_locks(offset, limit)`, at most 20 per page. A finalized failed transaction is not success.
 
-`deployments/` will contain source-matched deployment and controlled workflow evidence once network verification completes. Never infer a deployment from this README alone.
+## Verified Controlled Deployment
+
+Studionet, chain 61999: [0xA311d761A8b5451cC3d73eCB4e21cB008F7F1047](https://explorer-studio.genlayer.com/address/0xA311d761A8b5451cC3d73eCB4e21cB008F7F1047).
+
+`deployments/deployment.json` identifies the exact deployment, proposal, audit, lock and six transactions. `deployments/live-proof.json` records public readback: source match, finalized accepted execution, five met checks, matching full-document commitments, both named approvals and `frozen` state. Run `npm run verify:live` to repeat read-only verification; it neither signs nor submits anything. The example is controlled by two Studio test accounts, not independent customer adoption.
+
+The initial empty registry at `0x58383DD53B593029FA8ED7828E918eDA4514B9E5` was superseded to support an explicit root marker in Studio. It is not the reviewed deployment. Test fees only; no deposits, wagers or transfers occurred.
