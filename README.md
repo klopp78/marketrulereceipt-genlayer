@@ -31,7 +31,7 @@ genvm-lint lint contracts/market_rule_receipt.py
 npm ci
 ```
 
-The 39 official GenLayer Direct Mode tests execute contract behavior with deterministic HTTP/model doubles, not real consensus evidence. They cover complete lifecycle, all consequential validator fields, malformed results, changed/oversized/failed sources, unauthorized callers, stale audits, immutable history, namespace replay, URL authorities, pagination and malformed dates. Mocked results do not establish how live models will classify a policy. Full SDK semantic validation is separate from AST linting and may require the pinned SDK runner artifact.
+The 40 official GenLayer Direct Mode tests execute contract behavior with deterministic HTTP/model doubles, not real consensus evidence. They cover complete lifecycle, all consequential validator fields, malformed results, changed/oversized/failed sources, unauthorized callers, stale audits, immutable history, namespace replay, URL authorities, pagination and malformed dates. Mocked results do not establish how live models will classify a policy. Full SDK semantic validation is separate from AST linting and may require the pinned SDK runner artifact.
 
 ## Studio Workflow
 
@@ -39,7 +39,7 @@ Use the exact `contracts/market_rule_receipt.py` in Studio, normal full consensu
 
 `market_ref`, `resolver`, `question`, `yes_condition`, `no_condition`, `cutoff_basis`, `source_priority`, `fallback`, `opens_at`, `observation_cutoff`, `sources`.
 
-`sources` is one to three `{ "url": "https://…", "sha256": "<lowercase full-body digest>" }` objects. Text fields are nonempty and bounded; dates are UTC integer Unix seconds. For a reproducible controlled example, pin the repository's `examples/reporting-policy.txt` using a commit-specific raw URL. It is explicitly fictional reporting documentation, not a claim about an actual release.
+For the first proposal, use `parent_id` equal to `-` in Studio (canonicalized to the empty root); later revisions use their actual parent ID. `sources` is one to three `{ "url": "https://…", "sha256": "<lowercase full-body digest>" }` objects. Text fields are nonempty and bounded; dates are UTC integer Unix seconds. For a reproducible controlled example, pin the repository's `examples/reporting-policy.txt` using a commit-specific raw URL. It is explicitly fictional reporting documentation, not a claim about an actual release.
 
 Record the returned proposal ID, audit ID and lock ID from finalized successful executions. Confirm `get_proposal`, `get_audit`, `get_lock` and `get_frozen_policy(issuer, market_ref)` against those exact identifiers. Historical discovery uses `list_proposals(offset, limit)` and `list_locks(offset, limit)`, at most 20 per page. A finalized failed transaction is not success.
 

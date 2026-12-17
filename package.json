@@ -1,1 +1,1 @@
-{"name":"marketrulereceipt-genlayer","private":true,"version":"1.0.0","type":"module","scripts":{"verify:live":"node scripts/verify-live.mjs"},"dependencies":{"genlayer-js":"2.0.0","viem":"2.38.0"}}
+{"name":"marketrulereceipt-genlayer","private":true,"version":"1.0.0","type":"module","scripts":{"verify:live":"node scripts/verify-live.mjs"},"dependencies":{"genlayer-js":"2.0.0","viem":"2.38.0"},"overrides":{"ws":"8.23.0"}}

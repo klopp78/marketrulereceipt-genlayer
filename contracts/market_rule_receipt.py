@@ -182,6 +182,8 @@ class MarketRuleReceipt(gl.contract.Contract):
 
     @gl.public.write
     def propose_policy(self, policy_json: str, nonce: str, parent_id: str) -> str:
+        if parent_id == "-":
+            parent_id = ""
         data = parse(text(policy_json, 10000))
         required = {"market_ref", "resolver", "question", "yes_condition", "no_condition", "cutoff_basis", "source_priority", "fallback", "opens_at", "observation_cutoff", "sources"}
         if not isinstance(data, dict) or set(data) != required:

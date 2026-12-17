@@ -176,6 +176,11 @@ def test_revision_preserves_history_and_namespace(env):
     assert json.loads(c.list_proposals(1,1)) == [pid2]
     with pytest.raises(Exception): c.list_proposals(0,21)
 
+def test_studio_explicit_root_marker(env):
+    vm,c = env
+    pid = proposed(c,parent='-')
+    assert json.loads(c.get_proposal(pid))['config']['parent_id'] == ''
+
 @pytest.mark.parametrize('bad',['https://u@example.org/a','https://v@example.org/a','https://example.org:443/a','https://example.org/%2f','https://example.org/../a','http://example.org/a','https://127.0.0.1/a','https://example.local/a','https://example.org/a#x'])
 def test_ambiguous_source_authority_rejected(env,bad):
     vm,c = env
